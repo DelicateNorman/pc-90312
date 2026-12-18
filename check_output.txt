@@ -1,0 +1,19 @@
+r=4, p=7, b=2/5: bound 279/2, first integer 140; 1000 strict exterior tests
+r=4, p=6, b=2/5: bound 135, first integer 135; 1000 strict exterior tests
+r=3, p=5, b=3/7: bound 74, first integer 74; 1000 strict exterior tests
+r=3, p=4, b=3/7: bound 70, first integer 70; 1000 strict exterior tests
+r=3: 96 dual points, 96 indefinite; 288 pair inequalities
+r=3: both contact points, singularity, sharp norm, positive exterior witness OK
+d=6, r=3, p=5: both real traces, 31 quartic interpolations, 5 replacements OK
+d=9, r=3, p=5: both real traces, 49 quartic interpolations, 5 replacements OK
+d=16, r=3, p=5: both real traces, 91 quartic interpolations, 5 replacements OK
+r=4: 96 dual points, 96 indefinite; 288 pair inequalities
+r=4: both contact points, singularity, sharp norm, positive exterior witness OK
+d=6, r=4, p=7: both real traces, 41 quartic interpolations, 7 replacements OK
+d=9, r=4, p=7: both real traces, 65 quartic interpolations, 7 replacements OK
+d=16, r=4, p=7: both real traces, 121 quartic interpolations, 7 replacements OK
+d=8: four sectors, all ranks 5, 24 non-null replies plus 4 nulls; 52 leaves
+POVM conditional probabilities (rows = declared labels):
+[[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]]

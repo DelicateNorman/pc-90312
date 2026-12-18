@@ -1,0 +1,2 @@
+Candidate ACCEPTED (d=8: unitary_err=1.11e-16, ortho_err=1.11e-16, marginal_err=2.78e-17)
+Elapsed: 0.0115s

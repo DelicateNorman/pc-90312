@@ -1,0 +1,21 @@
+# PC-90312 | 18 Dec 2026 UTC
+
+
+- 15:28–15:31. No earlier solution in the site or GitHub issue search. Read the pinned calibration and ran verify.py (all pass); opened Lim Thm 1 and Prop S2, Nathanson, Xiong et al., and Abdul-Hadi via Zenodo, searched DataCite. Lim's two labels per branch is the starting point. Replacing a projective partition by a convex decomposition of I means we can add one more traceless condition for a separating functional. Merely finding a balanced low-rank state from an extreme point gives no control of support overlaps. A random-subspace approach would need simultaneous signs for arbitrary traceless compressions, including spiky witnesses.
+
+- 15:31. Try a rectangular X with Gram close to I, small compressed Frobenius energies, plus quadratic penalties for the traces. Use second variations with trace derivatives zero. The traceless multiplier is a difficulty for individual columns. Taking the full tangent trace instead may bound the total defect, with the negative spectrum controlled by variations along a fixed ambient vector.
+
+- 15:32. Sum the Hessian in X*X, X*A X coordinates (an expansion via XX* has different terms in the same second variation). For each of at most seven excluded real tangent normals D replace DD* by a sum of matching rank-one contributions yy*, from tangent directions yv*, possible since 2r>7. Their combined multiplier contribution cancels exactly. To improve the decoding threshold, first considered the spectral radius of the 3 by 3 nonnegative matrix of compressed norms, not three separate 1/2 tests. Superseded by the pair cone test below.
+
+- 15:33. Choosing coefficient 2/3 makes the unpenalized objective exactly ||W*W-I||_F²/3 for W=[U_i X]. In WW* coordinates the remaining Hessian cost is nonnegative. A Frobenius radius 1 is immediate for the dual of the positive pair cone: its pair compressions are positive, so the Frobenius norm is bounded by the trace. Project the dual to equal diagonals and traceless off-diagonals.
+
+- 15:34. For a positive pair [A C; C* B]=[P;Q][P;Q]*, sum the inner products of p_i wedge q_j and p_j wedge q_i (rows). This bounds tr AB - |tr C|² by tr A tr B - ||C||². The orthogonal projection of a dual matrix onto equal diagonals and traceless off-diagonals thus has squared norm ≤ (5/6) trace² for r=4. Gives sufficient defect s≤2/5.
+
+- 15:34–15:36. Centered both matrices at their scalar projections to get L(s). Derived thresholds by substitution and kept the dual norm estimate only for r>=3. Audited the trace cancellation on the full real basis and the rank-one replacements. Checked support inversion, complementary events, Alice's transpose and the separation argument. Constructed a boundary example with a singular Gram, then a d=8 unitary realization with two quaternionic blocks.
+
+- 15:37–15:38. Ran check.py --write. Caught a failed distance calculation in the first boundary example: for r=3 uniform scaling gave 1.836735 rather than 1.285714. Used the normal to the supporting hyperplane: scale only the first diagonal coordinate and all off-diagonal blocks by 1-b. Rechecked both signs at r=3,4. Independently test 192 globally indefinite dual points, 576 pair inequalities, four exact cutoffs and 4000 exterior points. Checked the two traces at six random inputs; 398 quartic interpolations and 36 weighted normal replacements. Generated the local d=8 certificate, verified its tree and ran the pinned --check-json on the full product expansion. All passed.
+- 15:39. Read the six-page proof and the example scope. The checker tests a fixed candidate, not the two-message theorem. The trace contains selected technical events with UTC timestamps, including an earlier draft and the failing check. Use the final paper for all claims.
+
+Background checks beyond the paper: [Nathanson on d=3](https://arxiv.org/abs/quant-ph/0411110), [Wang et al. on generalized Bell states](https://arxiv.org/abs/1703.08773), [Xiong et al., introduction](https://arxiv.org/abs/2403.10969), [Abdul-Hadi on d=4](https://doi.org/10.5281/zenodo.25297401). The theorem does not rely on the ququart preprint.
+
+[Reproduction instructions](README.md) · [Results](check_output.txt) · [Candidate](certificate_output.txt) · [Selected events](trace/actions.jsonl)
